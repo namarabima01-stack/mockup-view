@@ -1,0 +1,46 @@
+{
+  "pageId": "1766541801598",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766541785017",
+      "key": "dawda",
+      "name": "dawda",
+      "label": "dawda",
+      "type": "text",
+      "required": true,
+      "hint": "dawdwa"
+    },
+    {
+      "id": "1766541796731",
+      "key": "dawdawd",
+      "name": "dawdawd",
+      "label": "dawdawd",
+      "type": "text",
+      "required": true,
+      "hint": "dawdaw"
+    }
+  ],
+  "updatedAt": "2025-12-24T02:03:22.011Z"
+}

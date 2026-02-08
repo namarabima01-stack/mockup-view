@@ -1,0 +1,4 @@
+node_modules/
+.next/
+data/*.json
+public/uploads/

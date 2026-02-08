@@ -1,0 +1,38 @@
+{
+  "pageId": "1766657425416",
+  "dashboardFields": [
+    {
+      "id": "1766657395369",
+      "name": "dawdaw",
+      "type": "text",
+      "icon": "📊"
+    },
+    {
+      "id": "1766657401168",
+      "name": "cawda",
+      "type": "status-count",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766657411383",
+      "key": "cawdaw",
+      "name": "cawdaw",
+      "label": "cawdaw",
+      "type": "status-count",
+      "required": false,
+      "hint": ""
+    },
+    {
+      "id": "1766657417982",
+      "key": "tanggal",
+      "name": "Tanggal",
+      "label": "Tanggal",
+      "type": "file",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-25T10:10:27.216Z"
+}

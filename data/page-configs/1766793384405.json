@@ -1,0 +1,36 @@
+{
+  "pageId": "1766793384405",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766793378921",
+      "name": "apa_aja_dong",
+      "label": "Apa Aja dOng",
+      "type": "file",
+      "required": true,
+      "hint": "cawd"
+    }
+  ],
+  "updatedAt": "2025-12-26T23:56:25.044Z"
+}

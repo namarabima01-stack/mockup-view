@@ -1,0 +1,159 @@
+{
+  "pageId": "1766397925992",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "count",
+      "icon": "⏳"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "count",
+      "icon": "✅"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "folder",
+      "name": "Kategori",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "type80",
+      "name": "80 / Type",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "hariTanggal",
+      "name": "Hari / Tanggal",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "usulanAktivitas",
+      "name": "Usulan / Aktivitas",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "pengusul",
+      "name": "Pengusul",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "keterangan",
+      "name": "Keterangan",
+      "type": "textarea",
+      "required": false
+    },
+    {
+      "id": "statusUsulan",
+      "name": "Status Usulan",
+      "type": "select",
+      "options": [
+        "Disetujui",
+        "Dalam Proses",
+        "Ditolak"
+      ],
+      "required": true
+    },
+    {
+      "id": "status",
+      "name": "Status (Open/Closure)",
+      "type": "select",
+      "options": [
+        "Open",
+        "Closure"
+      ],
+      "required": false
+    },
+    {
+      "id": "reqPromoteDate",
+      "name": "Req Promote Date",
+      "type": "date",
+      "required": false
+    },
+    {
+      "id": "actualPromoteDate",
+      "name": "Actual Promote Date",
+      "type": "date",
+      "required": false
+    },
+    {
+      "id": "summaryHasil",
+      "name": "Summary Hasil",
+      "type": "textarea",
+      "required": false
+    },
+    {
+      "id": "rcb",
+      "name": "RCB",
+      "type": "select",
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "required": false
+    },
+    {
+      "id": "dmpStatus",
+      "name": "DMP Status",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "notulenStatus",
+      "name": "Status Notulen",
+      "type": "select",
+      "options": [
+        "Draft",
+        "Dibuat",
+        "Direvisi",
+        "Final"
+      ],
+      "required": false
+    },
+    {
+      "id": "arsipNotulen",
+      "name": "Arsip Notulen",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "notulis",
+      "name": "Notulis",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "ba",
+      "name": "BA",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "ptrPirFallback",
+      "name": "PTR / PIR / Fallback",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "field_1766471377127",
+      "name": "Field BarBdwbadu",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "updatedAt": "2025-12-23T06:29:48.257Z"
+}

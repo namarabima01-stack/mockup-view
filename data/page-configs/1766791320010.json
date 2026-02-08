@@ -1,0 +1,35 @@
+{
+  "pageId": "1766791320010",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766791315191",
+      "name": "xawda",
+      "label": "xawda",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "updatedAt": "2025-12-26T23:22:00.736Z"
+}

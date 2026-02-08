@@ -1,0 +1,23 @@
+{
+  "pageId": "1766558439646",
+  "dashboardFields": [
+    {
+      "id": "1766558414598",
+      "name": "An For",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766558429314",
+      "key": "an_for",
+      "name": "An For",
+      "label": "An For",
+      "type": "text",
+      "required": false,
+      "hint": "bima skuy"
+    }
+  ],
+  "updatedAt": "2025-12-24T06:40:40.022Z"
+}

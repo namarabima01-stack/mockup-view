@@ -1,0 +1,88 @@
+{
+  "pageId": "1766749456577",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766749411282",
+      "key": "test",
+      "name": "Test",
+      "label": "Test",
+      "type": "text",
+      "required": true,
+      "hint": "1"
+    },
+    {
+      "id": "1766749419020",
+      "key": "test_2",
+      "name": "Test 2",
+      "label": "Test 2",
+      "type": "textarea",
+      "required": true,
+      "hint": "2"
+    },
+    {
+      "id": "1766749430679",
+      "key": "test_3",
+      "name": "Test 3",
+      "label": "Test 3",
+      "type": "select",
+      "required": true,
+      "hint": "3",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "1766749438445",
+      "key": "test_4",
+      "name": "Test 4",
+      "label": "Test 4",
+      "type": "date",
+      "required": true,
+      "hint": "4"
+    },
+    {
+      "id": "1766749447444",
+      "key": "test_5",
+      "name": "Test 5",
+      "label": "Test 5",
+      "type": "number",
+      "required": true,
+      "hint": "5"
+    },
+    {
+      "id": "1766749454281",
+      "key": "test_6",
+      "name": "Test 6",
+      "label": "Test 6",
+      "type": "file",
+      "required": false,
+      "hint": "6"
+    }
+  ],
+  "updatedAt": "2025-12-26T11:44:17.318Z"
+}

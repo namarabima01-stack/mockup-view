@@ -1,0 +1,23 @@
+{
+  "pageId": "1766768892097",
+  "dashboardFields": [
+    {
+      "id": "1766768878286",
+      "name": "cawdaw",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766768890278",
+      "key": "andwa",
+      "name": "andwa",
+      "label": "andwa",
+      "type": "text",
+      "required": true,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-26T17:08:13.085Z"
+}

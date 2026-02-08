@@ -1,0 +1,37 @@
+{
+  "pageId": "1766749763236",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766749762253",
+      "key": "cawdaw",
+      "name": "cawdaw",
+      "label": "cawdaw",
+      "type": "file",
+      "required": false,
+      "hint": "cawd"
+    }
+  ],
+  "updatedAt": "2025-12-26T11:49:23.646Z"
+}

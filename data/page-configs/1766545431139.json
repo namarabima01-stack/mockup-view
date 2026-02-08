@@ -1,0 +1,23 @@
+{
+  "pageId": "1766545431139",
+  "dashboardFields": [
+    {
+      "id": "1766545412742",
+      "name": "bima namara",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766545423556",
+      "key": "bima_namara",
+      "name": "bima namara",
+      "label": "bima namara",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-24T03:03:52.348Z"
+}

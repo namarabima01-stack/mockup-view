@@ -1,0 +1,35 @@
+{
+  "pageId": "1766640922913",
+  "dashboardFields": [
+    {
+      "id": "1766640892252",
+      "name": "dawnnkd",
+      "type": "text",
+      "icon": "📊"
+    },
+    {
+      "id": "1766640898795",
+      "name": "cawd",
+      "type": "sum",
+      "icon": "📊"
+    },
+    {
+      "id": "1766640904549",
+      "name": "cxa",
+      "type": "average",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766640910881",
+      "key": "ndawn",
+      "name": "ndawn",
+      "label": "ndawn",
+      "type": "average",
+      "required": false,
+      "hint": "dca"
+    }
+  ],
+  "updatedAt": "2025-12-25T05:35:23.301Z"
+}

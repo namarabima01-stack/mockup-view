@@ -1,0 +1,37 @@
+{
+  "pageId": "1766791390382",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766791389196",
+      "key": "cek_123",
+      "name": "Cek 123",
+      "label": "Cek 123",
+      "type": "textarea",
+      "required": true,
+      "hint": "dc"
+    }
+  ],
+  "updatedAt": "2025-12-26T23:23:10.448Z"
+}

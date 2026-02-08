@@ -1,0 +1,23 @@
+{
+  "pageId": "1766558566563",
+  "dashboardFields": [
+    {
+      "id": "1766558555265",
+      "name": "jdnawd",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766558565298",
+      "key": "ndanwnda",
+      "name": "ndanwnda",
+      "label": "ndanwnda",
+      "type": "text",
+      "required": true,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-24T06:42:46.605Z"
+}

@@ -1,0 +1,36 @@
+{
+  "pageId": "1766792461691",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766792451575",
+      "name": "satu_keyakinan",
+      "label": "Satu Keyakinan",
+      "type": "file",
+      "required": true,
+      "hint": "View down"
+    }
+  ],
+  "updatedAt": "2025-12-26T23:41:01.748Z"
+}

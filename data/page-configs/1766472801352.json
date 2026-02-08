@@ -1,0 +1,62 @@
+{
+  "pageId": "1766472801352",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "title",
+      "name": "Judul",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "description",
+      "name": "Deskripsi",
+      "type": "textarea",
+      "required": false
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "type": "select",
+      "options": [
+        "Pending",
+        "Done"
+      ],
+      "required": true
+    },
+    {
+      "id": "date",
+      "name": "Tanggal",
+      "type": "date",
+      "required": false
+    },
+    {
+      "id": "field_1766473218609",
+      "name": "Field Baru",
+      "type": "file",
+      "required": false
+    }
+  ],
+  "updatedAt": "2025-12-23T07:00:22.845Z"
+}

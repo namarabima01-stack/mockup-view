@@ -1,0 +1,55 @@
+{
+  "pageId": "1766542671580",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766542649235",
+      "key": "dawdwa",
+      "name": "dawdwa",
+      "label": "dawdwa",
+      "type": "text",
+      "required": true,
+      "hint": ""
+    },
+    {
+      "id": "1766542659351",
+      "key": "dawdaw",
+      "name": "dawdaw",
+      "label": "dawdaw",
+      "type": "textarea",
+      "required": false,
+      "hint": "dawdwacca"
+    },
+    {
+      "id": "1766542669883",
+      "key": "bimskuy_dong",
+      "name": "bimskuy dong",
+      "label": "bimskuy dong",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-24T02:17:51.936Z"
+}

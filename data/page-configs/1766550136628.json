@@ -1,0 +1,23 @@
+{
+  "pageId": "1766550136628",
+  "dashboardFields": [
+    {
+      "id": "1766550120643",
+      "name": "bimanamara",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766550129274",
+      "key": "bimamara",
+      "name": "bimamara",
+      "label": "bimamara",
+      "type": "text",
+      "required": true,
+      "hint": "cawda"
+    }
+  ],
+  "updatedAt": "2025-12-24T04:22:17.134Z"
+}

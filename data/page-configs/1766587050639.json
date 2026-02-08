@@ -1,0 +1,23 @@
+{
+  "pageId": "1766587050639",
+  "dashboardFields": [
+    {
+      "id": "1766587043959",
+      "name": "dac",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766587049469",
+      "key": "xax",
+      "name": "xax",
+      "label": "xax",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-24T14:37:31.574Z"
+}

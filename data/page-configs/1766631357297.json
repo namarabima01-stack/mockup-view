@@ -1,0 +1,38 @@
+{
+  "pageId": "1766631357297",
+  "dashboardFields": [
+    {
+      "id": "1766588384484",
+      "name": "dawd",
+      "type": "text",
+      "icon": "📊"
+    },
+    {
+      "id": "1766631350243",
+      "name": "vsef",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766588393357",
+      "key": "dawdwa",
+      "name": "dawdwa",
+      "label": "dawdwa",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    },
+    {
+      "id": "1766631355903",
+      "key": "vsce",
+      "name": "vs,ce",
+      "label": "vs,ce",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-25T02:55:58.203Z"
+}

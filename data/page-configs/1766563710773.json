@@ -1,0 +1,29 @@
+{
+  "pageId": "1766563710773",
+  "dashboardFields": [
+    {
+      "id": "1766563696059",
+      "name": "dawd",
+      "type": "text",
+      "icon": "📊"
+    },
+    {
+      "id": "1766563704024",
+      "name": "xac",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766563709724",
+      "key": "xaw",
+      "name": "xaw",
+      "label": "xaw",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-24T08:08:31.098Z"
+}

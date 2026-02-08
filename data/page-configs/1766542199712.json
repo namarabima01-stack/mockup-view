@@ -1,0 +1,58 @@
+{
+  "pageId": "1766542199712",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766542161883",
+      "key": "dadw",
+      "name": "dadw",
+      "label": "dadw",
+      "type": "text",
+      "required": true,
+      "hint": "dawda"
+    },
+    {
+      "id": "1766542173165",
+      "key": "dawdaw_bimskuy",
+      "name": "dawdaw bimskuy",
+      "label": "dawdaw bimskuy",
+      "type": "text",
+      "required": false,
+      "hint": "dawdab bimskiy"
+    },
+    {
+      "id": "1766542185630",
+      "key": "namara_test",
+      "name": "namara test",
+      "label": "namara test",
+      "type": "select",
+      "required": false,
+      "hint": "danwnda",
+      "options": [
+        "Open"
+      ]
+    }
+  ],
+  "updatedAt": "2025-12-24T02:09:59.757Z"
+}

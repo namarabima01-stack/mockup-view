@@ -1,0 +1,37 @@
+{
+  "pageId": "1766768410708",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766768404377",
+      "key": "test_brok",
+      "name": "Test Brok",
+      "label": "Test Brok",
+      "type": "file",
+      "required": true,
+      "hint": "apa"
+    }
+  ],
+  "updatedAt": "2025-12-26T17:00:11.104Z"
+}

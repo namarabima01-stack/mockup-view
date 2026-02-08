@@ -1,0 +1,23 @@
+{
+  "pageId": "1766563517299",
+  "dashboardFields": [
+    {
+      "id": "1766563511173",
+      "name": "dawdc",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766563516299",
+      "key": "cax",
+      "name": "cax",
+      "label": "cax",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-24T08:05:17.849Z"
+}

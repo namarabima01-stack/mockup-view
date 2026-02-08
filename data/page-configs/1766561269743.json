@@ -1,0 +1,37 @@
+{
+  "pageId": "1766561269743",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766561264431",
+      "key": "sqsdw",
+      "name": "sQSDW",
+      "label": "sQSDW",
+      "type": "text",
+      "required": false,
+      "hint": "dawd"
+    }
+  ],
+  "updatedAt": "2025-12-24T07:27:50.497Z"
+}

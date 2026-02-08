@@ -1,0 +1,46 @@
+{
+  "pageId": "1766481361173",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766481350720",
+      "name": "apa test",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "1766481355790",
+      "name": "Bima",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "1766481359623",
+      "name": "namara",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "updatedAt": "2025-12-23T09:16:01.618Z"
+}

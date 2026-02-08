@@ -1,0 +1,32 @@
+{
+  "pageId": "1766636556815",
+  "dashboardFields": [
+    {
+      "id": "1766636059536",
+      "name": "Tes",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766636522987",
+      "key": "abaaa",
+      "name": "Abaaa",
+      "label": "Abaaa",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    },
+    {
+      "id": "1766636527968",
+      "key": "dawdk",
+      "name": "dawdk",
+      "label": "dawdk",
+      "type": "text",
+      "required": false,
+      "hint": "ac"
+    }
+  ],
+  "updatedAt": "2025-12-25T04:22:37.623Z"
+}

@@ -1,0 +1,23 @@
+{
+  "pageId": "1766560114128",
+  "dashboardFields": [
+    {
+      "id": "1766560103696",
+      "name": "Ningmas",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766560113110",
+      "key": "bimskuy",
+      "name": "bimskuy",
+      "label": "bimskuy",
+      "type": "text",
+      "required": true,
+      "hint": "apa aja"
+    }
+  ],
+  "updatedAt": "2025-12-24T07:08:34.849Z"
+}

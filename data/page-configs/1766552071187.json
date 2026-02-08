@@ -1,0 +1,23 @@
+{
+  "pageId": "1766552071187",
+  "dashboardFields": [
+    {
+      "id": "1766552062054",
+      "name": "Cadar",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766552070020",
+      "key": "cadar",
+      "name": "Cadar",
+      "label": "Cadar",
+      "type": "text",
+      "required": true,
+      "hint": "apa itu"
+    }
+  ],
+  "updatedAt": "2025-12-24T04:54:31.621Z"
+}

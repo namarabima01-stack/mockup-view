@@ -1,0 +1,32 @@
+{
+  "pageId": "1766631446990",
+  "dashboardFields": [
+    {
+      "id": "1766631426131",
+      "name": "ncanwdn",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766631436889",
+      "key": "cjawdj",
+      "name": "cjawdj",
+      "label": "cjawdj",
+      "type": "file",
+      "required": true,
+      "hint": "caw"
+    },
+    {
+      "id": "1766631444615",
+      "key": "cajwd",
+      "name": "cajwd",
+      "label": "cajwd",
+      "type": "text",
+      "required": false,
+      "hint": "cja"
+    }
+  ],
+  "updatedAt": "2025-12-25T02:57:27.061Z"
+}

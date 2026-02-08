@@ -1,0 +1,19 @@
+{
+  "pageId": "1766543689600",
+  "entryFields": [
+    {
+      "key": "dwadwa",
+      "label": "dwadwa",
+      "type": "text",
+      "hint": "c"
+    },
+    {
+      "key": "field_1766543701914",
+      "label": "Field Baru",
+      "type": "text",
+      "hint": "dawd",
+      "required": true
+    }
+  ],
+  "updatedAt": "2025-12-24T02:35:11.457Z"
+}

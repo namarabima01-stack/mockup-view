@@ -1,0 +1,23 @@
+{
+  "pageId": "1766561616317",
+  "dashboardFields": [
+    {
+      "id": "1766561599986",
+      "name": "dawdc",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766561614751",
+      "key": "dawdc",
+      "name": "dawdc",
+      "label": "dawdc",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-24T07:33:37.299Z"
+}

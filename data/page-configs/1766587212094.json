@@ -1,0 +1,23 @@
+{
+  "pageId": "1766587212094",
+  "dashboardFields": [
+    {
+      "id": "1766587206978",
+      "name": "aad",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766587211056",
+      "key": "cad",
+      "name": "cad",
+      "label": "cad",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-24T14:40:12.731Z"
+}

@@ -1,0 +1,23 @@
+{
+  "pageId": "1766634805178",
+  "dashboardFields": [
+    {
+      "id": "1766634787327",
+      "name": "adwad",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766634803700",
+      "key": "dawd",
+      "name": "dawd",
+      "label": "dawd",
+      "type": "file",
+      "required": false,
+      "hint": "caw"
+    }
+  ],
+  "updatedAt": "2025-12-25T03:53:26.027Z"
+}

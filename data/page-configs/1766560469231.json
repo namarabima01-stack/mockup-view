@@ -1,0 +1,23 @@
+{
+  "pageId": "1766560469231",
+  "dashboardFields": [
+    {
+      "id": "1766560456551",
+      "name": "dashboard ae",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766560461232",
+      "key": "cawd",
+      "name": "cawd",
+      "label": "cawd",
+      "type": "text",
+      "required": false,
+      "hint": "cca"
+    }
+  ],
+  "updatedAt": "2025-12-24T07:14:29.632Z"
+}

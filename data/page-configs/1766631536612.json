@@ -1,0 +1,37 @@
+{
+  "pageId": "1766631536612",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766631526087",
+      "key": "cawd",
+      "name": "cawd",
+      "label": "cawd",
+      "type": "file",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-25T02:58:57.161Z"
+}

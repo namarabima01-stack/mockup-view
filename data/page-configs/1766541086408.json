@@ -1,0 +1,55 @@
+{
+  "pageId": "1766541086408",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766541060879",
+      "key": "abc_n",
+      "name": "Abc n",
+      "label": "Abc n",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    },
+    {
+      "id": "1766541066361",
+      "key": "dawda",
+      "name": "dawda",
+      "label": "dawda",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    },
+    {
+      "id": "1766541074177",
+      "key": "dawd",
+      "name": "dawd",
+      "label": "dawd",
+      "type": "text",
+      "required": true,
+      "hint": "dawda"
+    }
+  ],
+  "updatedAt": "2025-12-24T01:51:26.881Z"
+}

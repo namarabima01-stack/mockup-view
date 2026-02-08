@@ -1,0 +1,46 @@
+{
+  "pageId": "1766482576980",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766482568131",
+      "name": "apa aja",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "1766482571132",
+      "name": "tes",
+      "type": "text",
+      "required": false
+    },
+    {
+      "id": "1766482575714",
+      "name": "bimskuy",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "updatedAt": "2025-12-23T09:36:17.431Z"
+}

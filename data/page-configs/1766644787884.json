@@ -1,0 +1,23 @@
+{
+  "pageId": "1766644787884",
+  "entryFields": [
+    {
+      "key": "cawdwa",
+      "label": "cawdwa",
+      "type": "text"
+    },
+    {
+      "key": "cawdwa_copy_1766644828761",
+      "label": "cawdwa (Copy)",
+      "type": "text"
+    },
+    {
+      "key": "field_1766644833344",
+      "label": "Field Baru",
+      "type": "text",
+      "hint": "",
+      "required": false
+    }
+  ],
+  "updatedAt": "2025-12-25T06:40:37.317Z"
+}

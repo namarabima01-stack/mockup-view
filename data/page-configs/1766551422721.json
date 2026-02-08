@@ -1,0 +1,23 @@
+{
+  "pageId": "1766551422721",
+  "dashboardFields": [
+    {
+      "id": "1766551385742",
+      "name": "apa aja dong",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766551407457",
+      "key": "apa_aja_dong",
+      "name": "apa aja dong",
+      "label": "apa aja dong",
+      "type": "text",
+      "required": false,
+      "hint": "ga tau"
+    }
+  ],
+  "updatedAt": "2025-12-24T04:43:43.230Z"
+}

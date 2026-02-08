@@ -1,0 +1,23 @@
+{
+  "pageId": "1766588395999",
+  "dashboardFields": [
+    {
+      "id": "1766588384484",
+      "name": "dawd",
+      "type": "text",
+      "icon": "📊"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766588393357",
+      "key": "dawdwa",
+      "name": "dawdwa",
+      "label": "dawdwa",
+      "type": "text",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-24T14:59:56.472Z"
+}

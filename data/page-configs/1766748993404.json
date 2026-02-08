@@ -1,0 +1,95 @@
+{
+  "pageId": "1766748993404",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766748938761",
+      "key": "apa_aja_tes",
+      "name": "Apa aja tes",
+      "label": "Apa aja tes",
+      "type": "text",
+      "required": true,
+      "hint": "cnaawd"
+    },
+    {
+      "id": "1766748949893",
+      "key": "bima",
+      "name": "Bima",
+      "label": "Bima",
+      "type": "textarea",
+      "required": true,
+      "hint": "cawd"
+    },
+    {
+      "id": "1766748960741",
+      "key": "caxa",
+      "name": "caxa",
+      "label": "caxa",
+      "type": "select",
+      "required": false,
+      "hint": "cawd",
+      "options": [
+        "Bima",
+        "Namara"
+      ]
+    },
+    {
+      "id": "1766748975972",
+      "key": "cawd",
+      "name": "cawd",
+      "label": "cawd",
+      "type": "date",
+      "required": true,
+      "hint": "cawd"
+    },
+    {
+      "id": "1766748982839",
+      "key": "dawd",
+      "name": "Dawd",
+      "label": "Dawd",
+      "type": "number",
+      "required": false,
+      "hint": "cawd"
+    },
+    {
+      "id": "1766748985805",
+      "key": "kck",
+      "name": "kck",
+      "label": "kck",
+      "type": "number",
+      "required": false,
+      "hint": ""
+    },
+    {
+      "id": "1766748992320",
+      "key": "dawdaw",
+      "name": "dawdaw",
+      "label": "dawdaw",
+      "type": "file",
+      "required": false,
+      "hint": ""
+    }
+  ],
+  "updatedAt": "2025-12-26T11:36:33.967Z"
+}

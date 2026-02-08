@@ -1,0 +1,46 @@
+{
+  "pageId": "1766766619158",
+  "dashboardFields": [
+    {
+      "id": "total",
+      "name": "Total Data",
+      "type": "count",
+      "icon": "📊"
+    },
+    {
+      "id": "pending",
+      "name": "Pending",
+      "type": "status-count",
+      "icon": "⏳",
+      "statusValue": "Pending"
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "type": "status-count",
+      "icon": "✅",
+      "statusValue": "Done"
+    }
+  ],
+  "entryFields": [
+    {
+      "id": "1766766607845",
+      "key": "test_abc",
+      "name": "Test Abc",
+      "label": "Test Abc",
+      "type": "text",
+      "required": true,
+      "hint": "dcawd"
+    },
+    {
+      "id": "1766766617741",
+      "key": "bimskuy",
+      "name": "Bimskuy",
+      "label": "Bimskuy",
+      "type": "file",
+      "required": true,
+      "hint": "Upload"
+    }
+  ],
+  "updatedAt": "2025-12-26T16:30:19.808Z"
+}

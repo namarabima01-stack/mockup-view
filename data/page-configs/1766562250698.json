@@ -1,0 +1,25 @@
+{
+  "pageId": "1766562250698",
+  "entryFields": [
+    {
+      "key": "cawdaw",
+      "label": "cawdaw",
+      "type": "text"
+    },
+    {
+      "key": "field_1766562270061",
+      "label": "dwacawd",
+      "type": "text",
+      "hint": "dawd",
+      "required": false
+    },
+    {
+      "key": "field_1766562277261",
+      "label": "Field Baru",
+      "type": "text",
+      "hint": "",
+      "required": false
+    }
+  ],
+  "updatedAt": "2025-12-24T07:44:41.255Z"
+}
